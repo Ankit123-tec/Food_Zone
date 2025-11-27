@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+header {
+    background: #ff4d4d;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Contact Section */
+.contact-section {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contact-section h2 {
+  text-align: center;
+  color: #ff6347;
+}
+
+.contact-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #ff6347;
+}
+
+.btn-msg {
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #ff6347;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-msg:hover {
+  background: #e5533d;
+}
+
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #ff6347;
+  color: white;
+  margin-top: 30px;
+}
+footer{
+    background-color: rgb(207, 201, 201);
+    color: black;
+}
+.foot{
+    color: black;
+    text-align: center;
+    
+}
+.foot1 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.signup{
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 75px;
+    text-align: center;
+}

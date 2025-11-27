@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background: #ff4d4d;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: url("https://t3.ftcdn.net/jpg/09/05/79/38/360_F_905793832_bWjCzS2gCEJeBeH1muZfcoExtxC8fZSx.jpg") no-repeat center/cover;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.hero .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ff4d4d;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.menu {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #ff4d4d;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    padding: 15px;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.Most{
+    color: white;
+    background-color: #ff4d4d;
+    text-align: center;
+}
+.manyfood{
+    margin-top: 10px;
+    background-color: red;
+    color: white;
+}
+.product-page__item{
+    display: flex;
+    gap : 50px;
+}
+.card-gen_wrapper card-gen_wrapper__block{
+    border: black;
+    border-radius: 10%;
+}
+.items{
+    display: flex;;
+}
+
+footer{
+    background-color: rgb(207, 201, 201);
+}
+.signup{
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 75px;
+}
+.foot{
+    color: black;
+    text-align: center;
+    
+}
+.foot1 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-evenly;
+}

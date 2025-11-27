@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header>
+    <div class="logo">
+      <svg width="200" height="50" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+  
+  <style>
+    .brand-name {
+      font-family: 'Poppins', 'Helvetica', 'Arial', sans-serif;
+      font-weight: 700; /* Bold */
+      font-size: 40px;
+      letter-spacing: 1px;
+    }
+  </style>
+
+  <g id="logo-mark" transform="translate(10, 0)">
+    <path 
+      d="M 40,88 C 10,55 10,35 40,10 C 70,35 70,55 40,88 Z" 
+      fill="#FF6347" 
+    />
+    <path 
+      d="M 32,25 L 32,48 L 28,48 L 28,25 A 5,5 0 0 1 32,20 H 48 A 5,5 0 0 1 52,25 L 52,48 L 48,48 L 48,25 Z M 40,22 L 40,50" 
+      fill="#FFFFFF" 
+      stroke="#FFFFFF" 
+      stroke-width="4"
+    />
+  </g>
+
+  <g id="logo-text" transform="translate(100, 0)">
+    <text x="0" y="65" class="brand-name">
+      <tspan fill="#2c3e50">Food</tspan>
+      <tspan fill="#2ECC71">Zone</tspan>
+    </text>
+  </g>
+  
+</svg></div>
+    <nav>
+      <ul>
+        <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+        <li><a href="http://127.0.0.1:5500/Menu.html">Menu</a></li>
+        <li><a href="http://127.0.0.1:5500/About.html"><button class="signup">Login</button></a></li>
+        <li><a href="http://127.0.0.1:5500/Contect.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Welcome to Food Zone</h1>
+    </div>
+    <p>Delicious meals delivered to your doorstep</p>
+    <a href="#" class="btn">Order Now</a>
+  </section>
+  <h1 class="Most">Most popular Dishes of our restaurent</h1>
+  <section class="menu">
+    <h2>Our Special Dishes</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://kitchenatics.com/wp-content/uploads/2020/09/Cheese-pizza-1.jpg" alt="Pizza">
+        <h3><a href="https://www.zomato.com/restaurants/pizza" style="color: black; text-decoration: none;">Cheese Pizza</a></h3>
+        <p>Hot & cheesy pizza with fresh toppings</p>
+      </div>
+      <div class="card">
+        <img
+          src="data:image/jpeg;base64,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"
+          alt="Burger">
+        <h3><a href="https://www.swiggy.com/search?query=burger" style="color: black; text-decoration: none;">Classic Burger</a></h3>
+        <p>Juicy beef burger with crispy fries</p>
+      </div>
+      <div class="card">
+        <img src="https://www.yummytummyaarthi.com/wp-content/uploads/2022/07/italian-pasta-1.jpeg" alt="Pasta">
+        <h3><a href="https://www.tripadvisor.in/Restaurants-g297668-zfd10678-Jodhpur_Jodhpur_District_Rajasthan-Pasta.html"style="color: black; text-decoration: none;">Italian Pasta</a></h3>
+        <p>Authentic Italian pasta with creamy sauce</p>
+      </div>
+    </div>
+    <div class="contaimer">
+
+      <h1 class="manyfood">Many other item for food</h1>
+      <div class="product-page__item">
+        <div class="card-gen_wrapper card-gen_wrapper__block">
+          <div class="card-gen card-gen_horizontal ">
+            <div class="card-gen__image" role="presentation">
+              <picture>
+                <source
+                  srcset="https://d1rgpf387mknul.cloudfront.net/products/PLP/web/1x_web_20250505062811788801_241x132jpg, https://d1rgpf387mknul.cloudfront.net/products/PLP/web/2x_web_20250505062810403485_482x264jpg 2x, https://d1rgpf387mknul.cloudfront.net/products/PLP/web/3x_web_20250505062809682207_723x396jpg 3x"
+                  type="image/jpeg/png"><img
+                  src="https://d1rgpf387mknul.cloudfront.net/products/PLP/web/2x_web_20250505062810403485_482x264jpg"
+                  alt="Chicken Whopper Meal." class="card-gen__img">
+              </picture>
+            </div>
+            <div class="card-gen__content">
+              <div class="card-gen__top">
+                <div class="card-gen__item">
+                  <div class="card-gen__name u_cursor_pointer" role="presentation">
+                    <div class="card-gen__name-text">Chicken Whopper Meal.</div>
+                    <div class="card-gen__description">2 Chicken Whopper + Saucy Fries + 2 Cookie Crunch Sundae + 2
+                      Medium
+                      Soft Drink (Cola) </div>
+                    <div class="card-gen__descriptionNutrition"></div>
+                  </div>
+                  <div class="card-gen__label"><img
+                      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAIAAABuYg/PAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAASVJREFUeNpiDJPlZ6AXYGKgIxi+lrEgc7j5+OW1dalo+sOrl79++ojdMqBN9Su3UNGyxnCfa8ePjCaQgbcMGOc9qdF0smxNf8fpnVsPrl5Gc8uunTiybe50IGNhYyVysqaJZQsbKuGBuR1sK60sA/rpwbXLcO7q/o7XTx7RxDKgucDYQhOcVpxFE8uwRhKwgADGIpUtA5oITIFYpaYVZVHTMqCH8JiINXjJtwyY6vAnBGDCISYbMBGTLlYTcjjQJmCMUsEyItMbsEAhmFKYCBtxnNjERjAAmCgPHORsgL/AZMJf4JJa+uEvMFnwpAtgyaRlaUNySX38iKm7N2mWicrIUbc9MtosGLWMpOY3sLUMbMNSt/mN0zJgfiS+cBqNs4GyDCDAAK7Gk7l8D+X8AAAAAElFTkSuQmCC"
+                      alt="" width="12"></div>
+                </div>
+              </div>
+              <div class="card-gen__bottom">
+                <div class="card-gen__price">
+                  <div class="card-gen__amount"><span class="card-gen__currency">₹ 1215/-</span></div>
+                </div>
+                <div class="card-gen__addtocart"><button type="button"
+                    class="count-button takeaway   undefined undefined" fdprocessedid="o4haji">
+                    <div role="presentation" class="count-button__add"><span>ADD </span><span
+                        class="count-button__plus">+</span></div>
+                  </button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="product-page__item">
+          <div class="card-gen_wrapper card-gen_wrapper__block">
+            <div class="card-gen card-gen_horizontal ">
+              <div class="card-gen__image" role="presentation">
+                <picture>
+                  <source
+                    srcset="https://d1rgpf387mknul.cloudfront.net/products/PLP/web/1x_web_20250505062713419834_241x132jpg, https://d1rgpf387mknul.cloudfront.net/products/PLP/web/2x_web_20250505062712193247_482x264jpg 2x, https://d1rgpf387mknul.cloudfront.net/products/PLP/web/3x_web_20250505062710729650_723x396jpg 3x"
+                    type="image/jpeg/png"><img
+                    src="https://d1rgpf387mknul.cloudfront.net/products/PLP/web/2x_web_20250505062712193247_482x264jpg"
+                    alt="BK Chicken Burger Meal." class="card-gen__img">
+                </picture>
+              </div>
+              <div class="card-gen__content">
+                <div class="card-gen__top">
+                  <div class="card-gen__item">
+                    <div class="card-gen__name u_cursor_pointer" role="presentation">
+                      <div class="card-gen__name-text">BK Chicken Burger Meal.</div>
+                      <div class="card-gen__description">2 BK Chicken Burger + Saucy Fries + 2 Cookie Crunch Sundae + 2
+                        Medium Soft Drink (Cola) </div>
+                      <div class="card-gen__descriptionNutrition"></div>
+                    </div>
+                    <div class="card-gen__label"><img
+                        src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAIAAABuYg/PAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAASVJREFUeNpiDJPlZ6AXYGKgIxi+lrEgc7j5+OW1dalo+sOrl79++ojdMqBN9Su3UNGyxnCfa8ePjCaQgbcMGOc9qdF0smxNf8fpnVsPrl5Gc8uunTiybe50IGNhYyVysqaJZQsbKuGBuR1sK60sA/rpwbXLcO7q/o7XTx7RxDKgucDYQhOcVpxFE8uwRhKwgADGIpUtA5oITIFYpaYVZVHTMqCH8JiINXjJtwyY6vAnBGDCISYbMBGTLlYTcjjQJmCMUsEyItMbsEAhmFKYCBtxnNjERjAAmCgPHORsgL/AZMJf4JJa+uEvMFnwpAtgyaRlaUNySX38iKm7N2mWicrIUbc9MtosGLWMpOY3sLUMbMNSt/mN0zJgfiS+cBqNs4GyDCDAAK7Gk7l8D+X8AAAAAElFTkSuQmCC"
+                        alt="" width="12"></div>
+                  </div>
+                </div>
+                <div class="card-gen__bottom">
+                  <div class="card-gen__price">
+                    <div class="card-gen__amount"><span class="card-gen__currency">₹ 1075/-</span></div>
+                  </div>
+                  <div class="card-gen__addtocart"><button type="button"
+                      class="count-button takeaway   undefined undefined" fdprocessedid="evb3u">
+                      <div role="presentation" class="count-button__add"><span>ADD </span><span
+                          class="count-button__plus">+</span></div>
+                    </button></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr>
+    <div class="items">
+      <div class="items">
+        <button><img class="Food-menu samosa"
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Samosa.png"
+            width="300px"></button>
+      </div>
+      <div class="items">
+        <button><img class="Food-menu kachori"
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Kachori.png"
+            width="300px"></button>
+      </div>
+      <div class="items">
+        <button><img class="Food-menu Dosa"
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Dosa.png"
+            width="300px"></button>
+      </div>
+      <div class="items">
+        <button><img class="Food-menu Bhature"
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Chole%20Bhature.png"
+            width="300px"></button>
+      </div>
+      <div class="items">
+        <button><img class="Food-menu Bhature"
+            src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/PC_Mweb/Lassi.png"
+            width="300px"></button>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="foot">
+      back to top
+    </div>
+    <div class="foot1">
+      <ul>
+        <a><h4>About FoodZone</h4></a>
+        <p>Who We Are</p>
+        <p>Blog</p>
+        <p>Work With Us</p>
+        <p>Investor Relations</p>
+        <p>Report Fraud</p>
+        <p>Press Kit</p>
+        <p>Contact Us</p>
+      </ul>
+      <ul>
+        <a><h4>Zomaverse</h4></a>
+        <p>FoodLand</p>
+        <p>Blinkit</p>
+        <p>District</p>
+        <p>Feeding India</p>
+        <p>Hyperpure</p>
+        <p>Zomato Live</p>
+        <p>Weather Union</p>
+      </ul>
+      <ul>
+        <a><h4>For Restaurents</h4></a>
+        <p>parterner wit us</p>
+        <p>Apps for you</p>
+      </ul>
+      <ul>
+        <a><h4>Learn More</h4></a>
+        <p>privacy</p>
+        <p>security</p>
+        <p>term</p>
+      </ul>
+      <ul>
+        <a><h4>Social links</h4></a>
+        <img alt="image" src="https://b.zmtcdn.com/data/webuikit/9f0c85a5e33adb783fa0aef667075f9e1556003622.png" loading="lazy" class="sc-s1isp7-5 fyZwWD" width="150px">
+        <img alt="image" src="https://b.zmtcdn.com/data/webuikit/23e930757c3df49840c482a8638bf5c31556001144.png" loading="lazy" class="sc-s1isp7-5 fyZwWD" width="150px">
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

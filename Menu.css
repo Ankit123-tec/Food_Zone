@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+header {
+    background: #ff4d4d;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.signup{
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 75px;
+    text-align: center;
+}
+.loct{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+select{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    text-align: center;
+}
+.Text{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 400px;
+    height: 40PX;
+    border-radius: 5px;
+    text-align: center;
+    border: none;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    padding: 15px;
+    width: 300px;
+    transition: 0.3s;
+    margin: 20px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
